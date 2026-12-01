@@ -2,9 +2,10 @@ body {
     max-width: 100vw;
     margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #121212;
 }
 header {
-    background-color: #8cc0de;
+    background-color: #6a0dad;
     color: #FFFFFF;
     text-align: center;
     max-width: 800px;
@@ -12,34 +13,56 @@ header {
     padding: 16px;
 }
 main {
-    background-color: #eca9f5;
-    color: #711b7d;
+    background-color: #1e1e2f;
+    color: #f3e5f5;
     margin: 0 auto;
     padding: 16px;
     display: flex;
     flex-wrap: wrap; 
 }
 article {
-display: flex;
-flex-direction: column;
-align-items: center;
-text-align: center;
-justify-content: center;
-border: 1px solid darkblue;
-padding: 16px;
-box-sizing: border-box;
-box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-width: calc(33.333% - 32px);
-margin: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: #2a2a40;
+    border: 1px solid #9d4edd;
+    border-radius: 8px;
+    padding: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    width: calc(33.333% - 32px);
+    margin: 16px;
 }
-img{
-width: 80px;
-height: 80px;
+img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
 }
-.artigo-autor{
-font-weight: bold;
+.artigo-autor {
+    font-weight: bold;
+    color: #e0aaff;
+    font-size: 1.1em;
 }
-.direitos{
-text-align: center;
-color: darkblue;
+a {
+    color: #00f5d4;
+}
+button {
+    background-color: #3c096c;
+    color: white;
+    border: 1px solid #9d4edd;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 4px;
+}
+button:hover {
+    background-color: #5a189a;
+}
+.direitos {
+    text-align: center;
+    color: #c77dff;
+    padding: 16px;
 }
